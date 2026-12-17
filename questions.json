@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "eg-1",
+      "category": "Spelling",
+      "question": "Which spelling is correct?",
+      "correct_answer": "2",
+      "note": "Necessary has one c and two s’s.",
+      "source": "https://dictionary.cambridge.org/dictionary/english/necessary",
+      "option_1": "Necesary",
+      "option_2": "Necessary",
+      "option_3": "Neccessary",
+      "option_4": "Necessery"
+    },
+    {
+      "id": "eg-2",
+      "category": "Grammar",
+      "question": "Complete the sentence: “The teacher lent the book to Maya and ___.”",
+      "correct_answer": "4",
+      "note": "Me is the object form of I. It follows the preposition to, even when paired with Maya.",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-personal-i-me-you-him-it-they-etc",
+      "option_1": "I",
+      "option_2": "mine",
+      "option_3": "myself",
+      "option_4": "me"
+    },
+    {
+      "id": "eg-3",
+      "category": "Spelling",
+      "question": "Which word means “to divide or keep apart” and is spelled correctly?",
+      "correct_answer": "1",
+      "note": "The verb is spelled separate, with an a in the middle after the p.",
+      "source": "https://dictionary.cambridge.org/dictionary/english/separate",
+      "option_1": "Separate",
+      "option_2": "Seperate",
+      "option_3": "Sepparate",
+      "option_4": "Separrate"
+    },
+    {
+      "id": "eg-4",
+      "category": "Grammar",
+      "question": "Complete the sentence: “The list of names ___ on the desk yesterday.”",
+      "correct_answer": "3",
+      "note": "The subject is the singular noun list, not names. The past time marker yesterday calls for was.",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/subject-verb-agreement",
+      "option_1": "were",
+      "option_2": "are",
+      "option_3": "was",
+      "option_4": "is"
+    },
+    {
+      "id": "eg-5",
+      "category": "Spelling",
+      "question": "Which spelling completes “a rare ___” correctly?",
+      "correct_answer": "2",
+      "note": "Occurrence has two c’s, two r’s and ends in -ence.",
+      "source": "https://dictionary.cambridge.org/dictionary/english/occurrence",
+      "option_1": "Occurance",
+      "option_2": "Occurrence",
+      "option_3": "Occurence",
+      "option_4": "Ocurrence"
+    },
+    {
+      "id": "eg-6",
+      "category": "Grammar",
+      "question": "The train left on time, and we missed it. Complete the imagined alternative: “If the train ___ later, we would have caught it.”",
+      "correct_answer": "4",
+      "note": "For an unreal past condition, use the past perfect (had left) in the if-clause and would have plus a past participle in the result.",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+      "option_1": "leaves",
+      "option_2": "has left",
+      "option_3": "would leave",
+      "option_4": "had left"
+    }
+  ]
+}
