@@ -612,6 +612,545 @@
           "source": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "questions": [
+        {
+          "id": "eg-43",
+          "category": "Easy · Spelling",
+          "question": "Which spelling means “to accept as true”?",
+          "option_1": "beleive",
+          "option_2": "believe",
+          "option_3": "beleeve",
+          "option_4": "bellieve",
+          "correct_answer": "2",
+          "note": "Believe has i before e.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/believe"
+        },
+        {
+          "id": "eg-44",
+          "category": "Easy · Time expressions",
+          "question": "Choose the word that fits: “I’ve lived here ___ 2021.”",
+          "option_1": "for",
+          "option_2": "throughout",
+          "option_3": "during",
+          "option_4": "since",
+          "correct_answer": "4",
+          "note": "Since introduces the year when the continuing situation began.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/for-or-since"
+        },
+        {
+          "id": "eg-45",
+          "category": "Medium · Spelling",
+          "question": "Which spelling fits “the family runs a small ___”?",
+          "option_1": "business",
+          "option_2": "buisness",
+          "option_3": "busines",
+          "option_4": "bussiness",
+          "correct_answer": "1",
+          "note": "Business is spelled b-u-s-i-n-e-s-s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/business"
+        },
+        {
+          "id": "eg-46",
+          "category": "Medium · Reflexives",
+          "question": "Complete: “The machine can clean ___ without help.”",
+          "option_1": "himself",
+          "option_2": "themselves",
+          "option_3": "itself",
+          "option_4": "ourselves",
+          "correct_answer": "3",
+          "note": "Itself refers back to the machine, the subject of the sentence.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/reflexive-pronouns-myself-themselves-etc"
+        },
+        {
+          "id": "eg-47",
+          "category": "Hard · Question tags",
+          "question": "You think she is coming. Complete the usual confirmation tag: “She’s coming, ___?”",
+          "option_1": "does she",
+          "option_2": "isn’t she",
+          "option_3": "didn’t she",
+          "option_4": "wasn’t she",
+          "correct_answer": "2",
+          "note": "She’s is she is here. After a positive statement, the usual confirmation tag is negative: isn’t she.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/tags"
+        },
+        {
+          "id": "eg-48",
+          "category": "Hardest · Spelling",
+          "question": "Which spelling names how a word is spoken?",
+          "option_1": "pronounciation",
+          "option_2": "pronunciaton",
+          "option_3": "pronounciaton",
+          "option_4": "pronunciation",
+          "correct_answer": "4",
+          "note": "Pronunciation has -nun- rather than -noun-, even though pronounce has ou.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/pronunciation"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "questions": [
+        {
+          "id": "eg-49",
+          "category": "Easy · Spelling",
+          "question": "Which spelling identifies where an envelope should be delivered?",
+          "option_1": "adress",
+          "option_2": "addres",
+          "option_3": "address",
+          "option_4": "adrees",
+          "correct_answer": "3",
+          "note": "Address has double d and double s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/address"
+        },
+        {
+          "id": "eg-50",
+          "category": "Easy · Determiners",
+          "question": "Complete: “___ of the two tickets were valid.” The speaker says that each ticket worked.",
+          "option_1": "Both",
+          "option_2": "Neither",
+          "option_3": "Either",
+          "option_4": "None",
+          "correct_answer": "1",
+          "note": "Both refers to the two tickets together.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/both"
+        },
+        {
+          "id": "eg-51",
+          "category": "Medium · Spelling",
+          "question": "Which is the standard spelling of the noun for a list of survey questions?",
+          "option_1": "questionaire",
+          "option_2": "questionnare",
+          "option_3": "questionnairre",
+          "option_4": "questionnaire",
+          "correct_answer": "4",
+          "note": "Questionnaire contains two consecutive n’s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/questionnaire"
+        },
+        {
+          "id": "eg-52",
+          "category": "Medium · Time expressions",
+          "question": "Choose the phrase: “We waited outside ___ forty minutes.”",
+          "option_1": "since",
+          "option_2": "for",
+          "option_3": "until",
+          "option_4": "during",
+          "correct_answer": "2",
+          "note": "For introduces a duration, such as forty minutes.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/for-or-since"
+        },
+        {
+          "id": "eg-53",
+          "category": "Hard · Passive voice",
+          "question": "Which sentence keeps the meaning and shows that the work is happening now? “The council is widening the road.”",
+          "option_1": "The road is being widened.",
+          "option_2": "The road has been widened.",
+          "option_3": "The road was being widened.",
+          "option_4": "The road will be widened.",
+          "correct_answer": "1",
+          "note": "Present continuous passive uses is being plus the past participle widened.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/passive-forms"
+        },
+        {
+          "id": "eg-54",
+          "category": "Hardest · Spelling",
+          "question": "Choose the standard spelling of the place where you borrow books.",
+          "option_1": "liberry",
+          "option_2": "libbrary",
+          "option_3": "library",
+          "option_4": "librarry",
+          "correct_answer": "3",
+          "note": "Library has an r just after b and ends in -ary.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/library"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "questions": [
+        {
+          "id": "eg-55",
+          "category": "Easy · Spelling",
+          "question": "Which spelling fits “We planned a ___ birthday party”?",
+          "option_1": "suprise",
+          "option_2": "surprise",
+          "option_3": "surprizee",
+          "option_4": "surpriese",
+          "correct_answer": "2",
+          "note": "Surprise starts with sur- and ends in -prise.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/surprise"
+        },
+        {
+          "id": "eg-56",
+          "category": "Easy · Adverbs",
+          "question": "“Riya writes neatly every day.” Which word tells how Riya writes?",
+          "option_1": "Riya",
+          "option_2": "writes",
+          "option_3": "every",
+          "option_4": "neatly",
+          "correct_answer": "4",
+          "note": "Neatly is the adverb describing the manner of writing.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/adjectives-and-adverbs"
+        },
+        {
+          "id": "eg-57",
+          "category": "Medium · Spelling",
+          "question": "Pick the standard spelling for the habit of following rules or training steadily.",
+          "option_1": "discipline",
+          "option_2": "dicipline",
+          "option_3": "disipline",
+          "option_4": "discpline",
+          "correct_answer": "1",
+          "note": "Discipline begins disci- and ends -pline.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/discipline"
+        },
+        {
+          "id": "eg-58",
+          "category": "Medium · Reflexives",
+          "question": "Complete: “We made the sandwiches ___.” The speakers want to stress that nobody helped them.",
+          "option_1": "yourselves",
+          "option_2": "ourself",
+          "option_3": "ourselves",
+          "option_4": "themselves",
+          "correct_answer": "3",
+          "note": "Ourselves is the reflexive and emphatic form matching we.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/reflexive-pronouns-myself-themselves-etc"
+        },
+        {
+          "id": "eg-59",
+          "category": "Hard · Verb patterns",
+          "question": "Complete: “I enjoy ___ old postcards.”",
+          "option_1": "to collect",
+          "option_2": "collecting",
+          "option_3": "collected",
+          "option_4": "collect",
+          "correct_answer": "2",
+          "note": "Enjoy takes the -ing form when another verb follows it.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/verbs-followed-by-ing-or-infinitive"
+        },
+        {
+          "id": "eg-60",
+          "category": "Hardest · Spelling",
+          "question": "Which word describes what surrounds a person, animal or plant?",
+          "option_1": "enviroment",
+          "option_2": "environmet",
+          "option_3": "envrionment",
+          "option_4": "environment",
+          "correct_answer": "4",
+          "note": "Environment has an n immediately before -ment.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/environment"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "questions": [
+        {
+          "id": "eg-61",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names the quality of continuing despite difficulty?",
+          "option_1": "perseverence",
+          "option_2": "perseveranc",
+          "option_3": "perseverance",
+          "option_4": "perseveranse",
+          "correct_answer": "3",
+          "note": "Perseverance ends in -ance, not -ence.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/perseverance"
+        },
+        {
+          "id": "eg-62",
+          "category": "Easy · Articles",
+          "question": "Choose the indefinite article for “___ European city”.",
+          "option_1": "a",
+          "option_2": "an",
+          "option_3": "the",
+          "option_4": "each",
+          "correct_answer": "1",
+          "note": "European begins with the consonant y sound. Use a before that sound.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the"
+        },
+        {
+          "id": "eg-63",
+          "category": "Medium · Spelling",
+          "question": "Choose the spelling that means “to suggest that someone try something”.",
+          "option_1": "recomand",
+          "option_2": "recomend",
+          "option_3": "recommed",
+          "option_4": "recommend",
+          "correct_answer": "4",
+          "note": "Recommend has one c and two m’s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/recommend"
+        },
+        {
+          "id": "eg-64",
+          "category": "Medium · Relative clauses",
+          "question": "Choose the pronoun: “The book, ___ was printed in 1905, is fragile.”",
+          "option_1": "that",
+          "option_2": "which",
+          "option_3": "who",
+          "option_4": "whose",
+          "correct_answer": "2",
+          "note": "A non-defining relative clause between commas uses which for a thing. It cannot use that.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/relative-pronouns"
+        },
+        {
+          "id": "eg-65",
+          "category": "Hard · Question tags",
+          "question": "Complete the usual confirmation tag: “The batteries didn’t last, ___?”",
+          "option_1": "did they",
+          "option_2": "didn’t they",
+          "option_3": "do they",
+          "option_4": "were they",
+          "correct_answer": "1",
+          "note": "After didn’t, the usual tag is positive, using did and the pronoun they.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/tags"
+        },
+        {
+          "id": "eg-66",
+          "category": "Hardest · Spelling",
+          "question": "Which spelling fits “They had an ___ about the rules”?",
+          "option_1": "arguement",
+          "option_2": "arguemant",
+          "option_3": "argument",
+          "option_4": "arggument",
+          "correct_answer": "3",
+          "note": "Argument has no e between argu- and -ment.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/argument"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "questions": [
+        {
+          "id": "eg-67",
+          "category": "Easy · Spelling",
+          "question": "Which is the standard spelling for two straight lines that never meet and lie in the same plane?",
+          "option_1": "paralell",
+          "option_2": "parallel",
+          "option_3": "parralel",
+          "option_4": "parellel",
+          "correct_answer": "2",
+          "note": "Parallel has double l in the middle and a single l at the end.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/parallel"
+        },
+        {
+          "id": "eg-68",
+          "category": "Easy · Comparatives",
+          "question": "Choose the comparative form: “Of the two roads, this one is ___.”",
+          "option_1": "shortest",
+          "option_2": "short",
+          "option_3": "shorterer",
+          "option_4": "shorter",
+          "correct_answer": "4",
+          "note": "Shorter is the comparative form, used here to compare two roads.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting"
+        },
+        {
+          "id": "eg-69",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “to make something seem greater than it really is”?",
+          "option_1": "exaggerate",
+          "option_2": "exagerate",
+          "option_3": "exagerrate",
+          "option_4": "exaggarate",
+          "correct_answer": "1",
+          "note": "Exaggerate has two g’s and one r.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/exaggerate"
+        },
+        {
+          "id": "eg-70",
+          "category": "Medium · Determiners",
+          "question": "“___ key fits the lock. I tried both.” The speaker says the two keys failed. Choose the right word.",
+          "option_1": "Either",
+          "option_2": "Both",
+          "option_3": "Neither",
+          "option_4": "Every",
+          "correct_answer": "3",
+          "note": "Neither means not one and not the other of two.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/neither/"
+        },
+        {
+          "id": "eg-71",
+          "category": "Hard · Indirect speech",
+          "question": "“Did you lock the gate?” Ben asked. Choose the correct report.",
+          "option_1": "Ben asked whether had I locked the gate.",
+          "option_2": "Ben asked whether I had locked the gate.",
+          "option_3": "Ben asked did I lock the gate.",
+          "option_4": "Ben asked had I locked the gate.",
+          "correct_answer": "2",
+          "note": "In an indirect yes/no question, use if or whether and statement word order.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech"
+        },
+        {
+          "id": "eg-72",
+          "category": "Hardest · Spelling",
+          "question": "Find the correctly spelled noun for ownership or control of something.",
+          "option_1": "possesion",
+          "option_2": "posession",
+          "option_3": "possesson",
+          "option_4": "possession",
+          "correct_answer": "4",
+          "note": "Possession contains two pairs of s’s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/possession"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "questions": [
+        {
+          "id": "eg-73",
+          "category": "Easy · Spelling",
+          "question": "Which word is spelled correctly in “a ___ view from the hill”?",
+          "option_1": "beatiful",
+          "option_2": "beautifull",
+          "option_3": "beautiful",
+          "option_4": "beutiful",
+          "correct_answer": "3",
+          "note": "Beautiful begins b-e-a-u and ends in -ful with one l.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/beautiful"
+        },
+        {
+          "id": "eg-74",
+          "category": "Easy · Relative clauses",
+          "question": "Complete: “The neighbour ___ helped us moved last week.” Choose the pronoun for the person.",
+          "option_1": "who",
+          "option_2": "whose",
+          "option_3": "which",
+          "option_4": "whom",
+          "correct_answer": "1",
+          "note": "Who is the subject of helped. Whom is an object form, not the subject.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/relative-pronouns"
+        },
+        {
+          "id": "eg-75",
+          "category": "Medium · Spelling",
+          "question": "Which spelling names the start of an event or story?",
+          "option_1": "begining",
+          "option_2": "beggining",
+          "option_3": "begginning",
+          "option_4": "beginning",
+          "correct_answer": "4",
+          "note": "Beginning doubles the last n in begin before adding -ing.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/beginning"
+        },
+        {
+          "id": "eg-76",
+          "category": "Medium · Adverbs",
+          "question": "Which version uses an adverb to describe how the runner finished?",
+          "option_1": "The strong runner finished.",
+          "option_2": "The runner finished strongly.",
+          "option_3": "The runner looked strong.",
+          "option_4": "The runner was strong.",
+          "correct_answer": "2",
+          "note": "Only strongly modifies the action finished. Strong is an adjective.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/adjectives-and-adverbs"
+        },
+        {
+          "id": "eg-77",
+          "category": "Hard · Verb patterns",
+          "question": "Choose the sentence that means she paused her work in order to answer a call.",
+          "option_1": "She stopped to answer the call.",
+          "option_2": "She stopped answering the call.",
+          "option_3": "She finished answering the call.",
+          "option_4": "She avoided answering the call.",
+          "correct_answer": "1",
+          "note": "Stopped to answer means she interrupted something else in order to answer. Stopped answering means she no longer answered.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/verbs-followed-by-ing-or-infinitive"
+        },
+        {
+          "id": "eg-78",
+          "category": "Hardest · Spelling",
+          "question": "Which word is spelled correctly in “respond ___”?",
+          "option_1": "imediately",
+          "option_2": "immediatly",
+          "option_3": "immediately",
+          "option_4": "immedately",
+          "correct_answer": "3",
+          "note": "Immediately has two m’s and keeps the e before -ly.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/immediately"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "questions": [
+        {
+          "id": "eg-79",
+          "category": "Easy · Spelling",
+          "question": "Which spelling fits “Could I have the ___ for my purchase?”",
+          "option_1": "reciept",
+          "option_2": "receipt",
+          "option_3": "receept",
+          "option_4": "receitp",
+          "correct_answer": "2",
+          "note": "Receipt is spelled with e-i and a silent p.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/receipt"
+        },
+        {
+          "id": "eg-80",
+          "category": "Easy · Question tags",
+          "question": "Complete the usual confirmation tag: “Asha can swim, ___?”",
+          "option_1": "isn’t she",
+          "option_2": "does she",
+          "option_3": "couldn’t she",
+          "option_4": "can’t she",
+          "correct_answer": "4",
+          "note": "Use can again in the tag. The positive statement normally takes a negative tag.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/tags"
+        },
+        {
+          "id": "eg-81",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means an arrangement in levels of rank or importance?",
+          "option_1": "hierarchy",
+          "option_2": "heirarchy",
+          "option_3": "hierachy",
+          "option_4": "hierarcy",
+          "correct_answer": "1",
+          "note": "Hierarchy begins h-i-e and contains an r before -chy.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/hierarchy"
+        },
+        {
+          "id": "eg-82",
+          "category": "Medium · Articles",
+          "question": "Which article marks the bridge as the one both speakers already know? “I’ll meet you at ___ bridge.”",
+          "option_1": "a",
+          "option_2": "an",
+          "option_3": "the",
+          "option_4": "some",
+          "correct_answer": "3",
+          "note": "The definite article the points to a particular bridge identifiable to both people.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the"
+        },
+        {
+          "id": "eg-83",
+          "category": "Hard · Passive voice",
+          "question": "Start with “The team had packed the boxes before dawn.” Which version changes only the voice?",
+          "option_1": "The boxes have been packed before dawn.",
+          "option_2": "The boxes had been packed before dawn.",
+          "option_3": "The boxes were being packed before dawn.",
+          "option_4": "The boxes will have been packed before dawn.",
+          "correct_answer": "2",
+          "note": "Had been packed preserves the past perfect in the passive.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/passive-forms"
+        },
+        {
+          "id": "eg-84",
+          "category": "Hardest · Spelling",
+          "question": "Which spelling denotes communication or cooperation between groups?",
+          "option_1": "liason",
+          "option_2": "liaision",
+          "option_3": "liaisson",
+          "option_4": "liaison",
+          "correct_answer": "4",
+          "note": "Liaison starts l-i-a-i and has a single s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/liaison"
+        }
+      ]
     }
   ]
 }
