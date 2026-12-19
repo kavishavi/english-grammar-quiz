@@ -72,5 +72,546 @@
       "option_3": "would leave",
       "option_4": "had left"
     }
+  ],
+  "days": [
+    {
+      "date": "2026-12-18",
+      "questions": [
+        {
+          "id": "eg-1",
+          "category": "Spelling",
+          "question": "Which spelling is correct?",
+          "correct_answer": "2",
+          "note": "Necessary has one c and two s’s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/necessary",
+          "option_1": "Necesary",
+          "option_2": "Necessary",
+          "option_3": "Neccessary",
+          "option_4": "Necessery"
+        },
+        {
+          "id": "eg-2",
+          "category": "Grammar",
+          "question": "Complete the sentence: “The teacher lent the book to Maya and ___.”",
+          "correct_answer": "4",
+          "note": "Me is the object form of I. It follows the preposition to, even when paired with Maya.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-personal-i-me-you-him-it-they-etc",
+          "option_1": "I",
+          "option_2": "mine",
+          "option_3": "myself",
+          "option_4": "me"
+        },
+        {
+          "id": "eg-3",
+          "category": "Spelling",
+          "question": "Which word means “to divide or keep apart” and is spelled correctly?",
+          "correct_answer": "1",
+          "note": "The verb is spelled separate, with an a in the middle after the p.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/separate",
+          "option_1": "Separate",
+          "option_2": "Seperate",
+          "option_3": "Sepparate",
+          "option_4": "Separrate"
+        },
+        {
+          "id": "eg-4",
+          "category": "Grammar",
+          "question": "Complete the sentence: “The list of names ___ on the desk yesterday.”",
+          "correct_answer": "3",
+          "note": "The subject is the singular noun list, not names. The past time marker yesterday calls for was.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/subject-verb-agreement",
+          "option_1": "were",
+          "option_2": "are",
+          "option_3": "was",
+          "option_4": "is"
+        },
+        {
+          "id": "eg-5",
+          "category": "Spelling",
+          "question": "Which spelling completes “a rare ___” correctly?",
+          "correct_answer": "2",
+          "note": "Occurrence has two c’s, two r’s and ends in -ence.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/occurrence",
+          "option_1": "Occurance",
+          "option_2": "Occurrence",
+          "option_3": "Occurence",
+          "option_4": "Ocurrence"
+        },
+        {
+          "id": "eg-6",
+          "category": "Grammar",
+          "question": "The train left on time, and we missed it. Complete the imagined alternative: “If the train ___ later, we would have caught it.”",
+          "correct_answer": "4",
+          "note": "For an unreal past condition, use the past perfect (had left) in the if-clause and would have plus a past participle in the result.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+          "option_1": "leaves",
+          "option_2": "has left",
+          "option_3": "would leave",
+          "option_4": "had left"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "questions": [
+        {
+          "id": "eg-7",
+          "category": "Easy · Spelling",
+          "question": "Which spelling fits “a close ___”?",
+          "option_1": "freind",
+          "option_2": "friend",
+          "option_3": "friand",
+          "option_4": "frend",
+          "correct_answer": "2",
+          "note": "Friend is spelled f-r-i-e-n-d, with i before e.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/friend"
+        },
+        {
+          "id": "eg-8",
+          "category": "Easy · Adverbs",
+          "question": "Complete the sentence: “The nurse spoke ___ to the child.”",
+          "option_1": "softest",
+          "option_2": "softness",
+          "option_3": "soften",
+          "option_4": "softly",
+          "correct_answer": "4",
+          "note": "Softly is an adverb describing how the nurse spoke.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/adjectives-and-adverbs"
+        },
+        {
+          "id": "eg-9",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “to get something that is sent to you”?",
+          "option_1": "receive",
+          "option_2": "recieve",
+          "option_3": "receeve",
+          "option_4": "reciave",
+          "correct_answer": "1",
+          "note": "Receive is spelled with e before i after c.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/receive"
+        },
+        {
+          "id": "eg-10",
+          "category": "Medium · Relative clauses",
+          "question": "Complete the sentence: “I met the violinist ___ instrument had been repaired.”",
+          "option_1": "who",
+          "option_2": "whom",
+          "option_3": "whose",
+          "option_4": "which",
+          "correct_answer": "3",
+          "note": "Whose connects the instrument to the violinist; it shows possession.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/relative-pronouns"
+        },
+        {
+          "id": "eg-11",
+          "category": "Hard · Spelling",
+          "question": "A hotel offers a place to stay. How do you spell the noun for that lodging?",
+          "option_1": "accomodation",
+          "option_2": "accommodation",
+          "option_3": "acommodation",
+          "option_4": "accommoddation",
+          "correct_answer": "2",
+          "note": "Accommodation has a double c and a double m.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/accommodation"
+        },
+        {
+          "id": "eg-12",
+          "category": "Hardest · Reported speech",
+          "question": "Lena asked, “Where is the station?” Which version reports her question correctly?",
+          "option_1": "Lena asked where was the station.",
+          "option_2": "Lena asked where would the station be.",
+          "option_3": "Lena asked where the station had gone.",
+          "option_4": "Lena asked where the station was.",
+          "correct_answer": "4",
+          "note": "An indirect wh-question uses statement word order: the station was, not was the station.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "questions": [
+        {
+          "id": "eg-13",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names the chart you use to look up dates?",
+          "option_1": "calender",
+          "option_2": "calandar",
+          "option_3": "calendar",
+          "option_4": "callendar",
+          "correct_answer": "3",
+          "note": "A calendar shows dates. Its last three letters are d-a-r.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/calendar"
+        },
+        {
+          "id": "eg-14",
+          "category": "Easy · Articles",
+          "question": "Which article fits “___ umbrella”?",
+          "option_1": "an",
+          "option_2": "a",
+          "option_3": "the two",
+          "option_4": "those",
+          "correct_answer": "1",
+          "note": "Use an before the vowel sound at the start of umbrella. Here the question asks for the article, not another determiner.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the"
+        },
+        {
+          "id": "eg-15",
+          "category": "Medium · Spelling",
+          "question": "Choose the standard spelling of the word for a special right or advantage.",
+          "option_1": "privelege",
+          "option_2": "priviledge",
+          "option_3": "privillage",
+          "option_4": "privilege",
+          "correct_answer": "4",
+          "note": "Privilege has no d between the e and g.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/privilege"
+        },
+        {
+          "id": "eg-16",
+          "category": "Medium · Quantifiers",
+          "question": "Complete: “How ___ water is left in the jug?”",
+          "option_1": "many",
+          "option_2": "much",
+          "option_3": "several",
+          "option_4": "few",
+          "correct_answer": "2",
+          "note": "Water is uncountable here, so the question uses much.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers"
+        },
+        {
+          "id": "eg-17",
+          "category": "Hard · Spelling",
+          "question": "What is the standard spelling for a repeated beat in music?",
+          "option_1": "rhythm",
+          "option_2": "rythm",
+          "option_3": "rhythem",
+          "option_4": "rhythym",
+          "correct_answer": "1",
+          "note": "Rhythm starts with rh and has no letter e.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/rhythm"
+        },
+        {
+          "id": "eg-18",
+          "category": "Hardest · Verb patterns",
+          "question": "Choose the standard completion: “He avoided ___ during the film.”",
+          "option_1": "to talk",
+          "option_2": "he talks",
+          "option_3": "talking",
+          "option_4": "talked",
+          "correct_answer": "3",
+          "note": "Avoid takes the -ing form when followed by a verb.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/verbs-followed-by-ing-or-infinitive"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "questions": [
+        {
+          "id": "eg-19",
+          "category": "Easy · Spelling",
+          "question": "Which spelling completes “See you ___”?",
+          "option_1": "tomorow",
+          "option_2": "tomorrow",
+          "option_3": "tommorow",
+          "option_4": "tommorrow",
+          "correct_answer": "2",
+          "note": "Tomorrow has one m and two r’s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/tomorrow"
+        },
+        {
+          "id": "eg-20",
+          "category": "Easy · Comparatives",
+          "question": "Complete: “This suitcase is ___ than mine.”",
+          "option_1": "heaviest",
+          "option_2": "more heavier",
+          "option_3": "most heavy",
+          "option_4": "heavier",
+          "correct_answer": "4",
+          "note": "The standard comparative of heavy is heavier: change y to i and add -er.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting"
+        },
+        {
+          "id": "eg-21",
+          "category": "Medium · Spelling",
+          "question": "Which spelling names a group appointed to do a specific job?",
+          "option_1": "committee",
+          "option_2": "comittee",
+          "option_3": "commitee",
+          "option_4": "committe",
+          "correct_answer": "1",
+          "note": "Committee has double m, double t and double e.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/committee"
+        },
+        {
+          "id": "eg-22",
+          "category": "Medium · Tense",
+          "question": "Complete in standard English: “Last Friday, Amir ___ his old neighbour at the market.”",
+          "option_1": "has met",
+          "option_2": "meets",
+          "option_3": "met",
+          "option_4": "will meet",
+          "correct_answer": "3",
+          "note": "Last Friday is a completed time in the past, so use the past simple met.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-or-present-perfect"
+        },
+        {
+          "id": "eg-23",
+          "category": "Hard · Spelling",
+          "question": "Which word means your sense of whether your actions are right or wrong?",
+          "option_1": "concience",
+          "option_2": "conscience",
+          "option_3": "consience",
+          "option_4": "consciense",
+          "correct_answer": "2",
+          "note": "Conscience contains the letters s-c-i after con-. Do not confuse it with conscious.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/conscience"
+        },
+        {
+          "id": "eg-24",
+          "category": "Hardest · Passive voice",
+          "question": "Choose the passive version of “The crew will repair the bridge tomorrow.”",
+          "option_1": "The bridge is repaired tomorrow.",
+          "option_2": "The bridge was repaired yesterday.",
+          "option_3": "The bridge will repair itself tomorrow.",
+          "option_4": "The bridge will be repaired tomorrow.",
+          "correct_answer": "4",
+          "note": "A future passive uses will be plus the past participle repaired.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/passive-forms"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "questions": [
+        {
+          "id": "eg-25",
+          "category": "Easy · Spelling",
+          "question": "Which spelling belongs in “a busy ___ that serves lunch”?",
+          "option_1": "restaraunt",
+          "option_2": "resturant",
+          "option_3": "restaurant",
+          "option_4": "restourant",
+          "correct_answer": "3",
+          "note": "Restaurant has a-u right after rest-.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/restaurant"
+        },
+        {
+          "id": "eg-26",
+          "category": "Easy · Articles",
+          "question": "Complete: “It took us ___ hour to get home.”",
+          "option_1": "an",
+          "option_2": "a",
+          "option_3": "the two",
+          "option_4": "those",
+          "correct_answer": "1",
+          "note": "Hour starts with a vowel sound because its h is silent, so use an.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the"
+        },
+        {
+          "id": "eg-27",
+          "category": "Medium · Spelling",
+          "question": "Choose the standard spelling of the month after January.",
+          "option_1": "Febuary",
+          "option_2": "Februrary",
+          "option_3": "Februery",
+          "option_4": "February",
+          "correct_answer": "4",
+          "note": "February has an r after Feb- as well as the r near the end.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/february"
+        },
+        {
+          "id": "eg-28",
+          "category": "Medium · Relative clauses",
+          "question": "Complete: “This is the library ___ I borrowed the atlas.”",
+          "option_1": "who",
+          "option_2": "where",
+          "option_3": "whose",
+          "option_4": "what",
+          "correct_answer": "2",
+          "note": "Where introduces a clause about a place and means in which here.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses"
+        },
+        {
+          "id": "eg-29",
+          "category": "Hard · Spelling",
+          "question": "Which spelling means “clearly fixed or certain”?",
+          "option_1": "definite",
+          "option_2": "definate",
+          "option_3": "defenite",
+          "option_4": "deffinite",
+          "correct_answer": "1",
+          "note": "Definite has an i after the n, not an a.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/definite"
+        },
+        {
+          "id": "eg-30",
+          "category": "Hardest · Verb patterns",
+          "question": "Complete: “We hope ___ the final train.”",
+          "option_1": "catching",
+          "option_2": "we catching",
+          "option_3": "to catch",
+          "option_4": "will catching",
+          "correct_answer": "3",
+          "note": "When directly followed by another verb, hope takes a to-infinitive: hope to catch.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/verbs-followed-by-ing-or-infinitive"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "questions": [
+        {
+          "id": "eg-31",
+          "category": "Easy · Spelling",
+          "question": "Which spelling completes “daily ___ of the lift”?",
+          "option_1": "maintainance",
+          "option_2": "maintenance",
+          "option_3": "maintanance",
+          "option_4": "maintenence",
+          "correct_answer": "2",
+          "note": "The noun is maintenance. Its middle is -ten-, unlike maintain.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/maintenance"
+        },
+        {
+          "id": "eg-32",
+          "category": "Easy · Quantifiers",
+          "question": "Complete: “How ___ stamps are in the album?”",
+          "option_1": "much",
+          "option_2": "little",
+          "option_3": "either",
+          "option_4": "many",
+          "correct_answer": "4",
+          "note": "Stamps can be counted, so use how many.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers"
+        },
+        {
+          "id": "eg-33",
+          "category": "Medium · Spelling",
+          "question": "Choose the correctly spelled word for a line of people waiting.",
+          "option_1": "queue",
+          "option_2": "qeue",
+          "option_3": "queu",
+          "option_4": "quue",
+          "correct_answer": "1",
+          "note": "Queue is spelled q-u-e-u-e.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/queue"
+        },
+        {
+          "id": "eg-34",
+          "category": "Medium · Comparatives",
+          "question": "Choose the standard superlative: “Of the four routes, this is ___.”",
+          "option_1": "the less expensive",
+          "option_2": "the least expensiver",
+          "option_3": "the least expensive",
+          "option_4": "the less expensivest",
+          "correct_answer": "3",
+          "note": "With four routes and an extremum, use the superlative the least expensive.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting"
+        },
+        {
+          "id": "eg-35",
+          "category": "Hard · Spelling",
+          "question": "Which spelling means “to make someone feel ashamed or awkward”?",
+          "option_1": "embarass",
+          "option_2": "embarrass",
+          "option_3": "embarras",
+          "option_4": "emberrass",
+          "correct_answer": "2",
+          "note": "Embarrass has two r’s and two s’s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/embarrass"
+        },
+        {
+          "id": "eg-36",
+          "category": "Hardest · Tense",
+          "question": "Choose the tense for experience up to now: “I ___ that museum twice so far.”",
+          "option_1": "visited tomorrow",
+          "option_2": "will visit",
+          "option_3": "am visiting",
+          "option_4": "have visited",
+          "correct_answer": "4",
+          "note": "So far links the experiences to now, so the present perfect have visited fits.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-or-present-perfect"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "questions": [
+        {
+          "id": "eg-37",
+          "category": "Easy · Spelling",
+          "question": "Which is the standard spelling in “___ cleaner”?",
+          "option_1": "vaccum",
+          "option_2": "vaccuum",
+          "option_3": "vacuum",
+          "option_4": "vacumm",
+          "correct_answer": "3",
+          "note": "Vacuum has one c and two consecutive u’s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/vacuum"
+        },
+        {
+          "id": "eg-38",
+          "category": "Easy · Adverbs",
+          "question": "In “Nina almost missed the train,” which word modifies missed?",
+          "option_1": "almost",
+          "option_2": "train",
+          "option_3": "Nina",
+          "option_4": "the",
+          "correct_answer": "1",
+          "note": "Almost tells us how close Nina came to missing the train; it modifies the verb.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/adjectives-and-adverbs"
+        },
+        {
+          "id": "eg-39",
+          "category": "Medium · Spelling",
+          "question": "Which word is spelled correctly in “a book of English ___”?",
+          "option_1": "grammer",
+          "option_2": "gramar",
+          "option_3": "grammor",
+          "option_4": "grammar",
+          "correct_answer": "4",
+          "note": "Grammar has two m’s and ends in -ar.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/grammar"
+        },
+        {
+          "id": "eg-40",
+          "category": "Medium · Passive voice",
+          "question": "Choose the passive version of “The clerk has filed the reports.”",
+          "option_1": "The reports had been filed.",
+          "option_2": "The reports have been filed.",
+          "option_3": "The reports were being filed.",
+          "option_4": "The reports are being filed.",
+          "correct_answer": "2",
+          "note": "Have been filed keeps the present perfect tense while making the reports the subject.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/passive-forms"
+        },
+        {
+          "id": "eg-41",
+          "category": "Hard · Spelling",
+          "question": "Which correctly spelled adjective describes someone who playfully causes trouble?",
+          "option_1": "mischievous",
+          "option_2": "mischievious",
+          "option_3": "mischevious",
+          "option_4": "mischevous",
+          "correct_answer": "1",
+          "note": "The ending is -vous, with no i after the v.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/mischievous"
+        },
+        {
+          "id": "eg-42",
+          "category": "Hardest · Indirect questions",
+          "question": "Complete the indirect question: “Can you tell me ___?”",
+          "option_1": "when does the shop close",
+          "option_2": "when closes the shop",
+          "option_3": "when the shop closes",
+          "option_4": "the shop when closes",
+          "correct_answer": "3",
+          "note": "The embedded question uses statement order: the shop closes.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech"
+        }
+      ]
+    }
   ]
 }
