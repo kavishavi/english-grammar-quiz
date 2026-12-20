@@ -1151,6 +1151,314 @@
           "source": "https://dictionary.cambridge.org/dictionary/english/liaison"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "questions": [
+        {
+          "id": "eg-85",
+          "category": "Easy · Spelling",
+          "question": "Which spelling means “facts or understanding gained through study or experience”?",
+          "option_1": "knowlege",
+          "option_2": "knowledg",
+          "option_3": "knowledge",
+          "option_4": "knowledje",
+          "correct_answer": "3",
+          "note": "Knowledge keeps the spelling know at the beginning and ends in -ledge.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/knowledge"
+        },
+        {
+          "id": "eg-86",
+          "category": "Easy · Past continuous",
+          "question": "Complete: “While I ___ dinner, the lights went out.” Use an action in progress.",
+          "option_1": "was cooking",
+          "option_2": "cooked later",
+          "option_3": "will cook",
+          "option_4": "am cooking",
+          "correct_answer": "1",
+          "note": "Was cooking shows that the cooking was already in progress when the lights went out.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/past-continuous-i-was-working"
+        },
+        {
+          "id": "eg-87",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “able to be used or obtained”?",
+          "option_1": "availible",
+          "option_2": "availabel",
+          "option_3": "avialable",
+          "option_4": "available",
+          "correct_answer": "4",
+          "note": "Available uses -able, with an a rather than an i after the l.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/available"
+        },
+        {
+          "id": "eg-88",
+          "category": "Medium · Quantifiers",
+          "question": "Complete: “The soup was ___ hot to eat.” The heat prevented us from eating it.",
+          "option_1": "very",
+          "option_2": "too",
+          "option_3": "much",
+          "option_4": "quite",
+          "correct_answer": "2",
+          "note": "Too hot to eat means hotter than is acceptable for eating.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/too"
+        },
+        {
+          "id": "eg-89",
+          "category": "Hard · Quantifiers",
+          "question": "Complete: “The suitcase is small ___ to fit under the seat.”",
+          "option_1": "enough",
+          "option_2": "rather",
+          "option_3": "too",
+          "option_4": "every",
+          "correct_answer": "1",
+          "note": "Enough follows the adjective small; it means sufficiently small.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/enough"
+        },
+        {
+          "id": "eg-90",
+          "category": "Hardest · Spelling",
+          "question": "Which spelling means “a special event, or a particular time when something happens”?",
+          "option_1": "ocasion",
+          "option_2": "occason",
+          "option_3": "occasion",
+          "option_4": "ocasian",
+          "correct_answer": "3",
+          "note": "Occasion has two c’s and just one s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/occasion"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "questions": [
+        {
+          "id": "eg-91",
+          "category": "Easy · Spelling",
+          "question": "Choose the standard British spelling for a person who lives next door.",
+          "option_1": "nieghbour",
+          "option_2": "neighbour",
+          "option_3": "neigbour",
+          "option_4": "neighboor",
+          "correct_answer": "2",
+          "note": "British English uses neighbour, with -our. The US spelling neighbor is not offered.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/neighbour"
+        },
+        {
+          "id": "eg-92",
+          "category": "Easy · Present continuous",
+          "question": "Choose the present continuous form: “Please wait. The doctor ___ a patient right now.”",
+          "option_1": "sees every day",
+          "option_2": "had seen",
+          "option_3": "will see",
+          "option_4": "is seeing",
+          "correct_answer": "4",
+          "note": "Is seeing shows an action currently in progress.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+        },
+        {
+          "id": "eg-93",
+          "category": "Medium · Spelling",
+          "question": "Which adjective means “having achieved the result you wanted”?",
+          "option_1": "successful",
+          "option_2": "succesful",
+          "option_3": "successfull",
+          "option_4": "succesfull",
+          "correct_answer": "1",
+          "note": "Successful keeps both c’s and s’s of success and adds -ful with one l.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/successful"
+        },
+        {
+          "id": "eg-94",
+          "category": "Medium · Determiners",
+          "question": "“___ pupil received a notebook.” Which word emphasises that the pupils got one apiece?",
+          "option_1": "All",
+          "option_2": "Both",
+          "option_3": "Each",
+          "option_4": "Many",
+          "correct_answer": "3",
+          "note": "Each treats the pupils individually and takes a singular noun here.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/each"
+        },
+        {
+          "id": "eg-95",
+          "category": "Hard · Future plans",
+          "question": "Rina has already decided to take a train. Which answer uses a previously decided plan with going to?",
+          "option_1": "I was taking the train.",
+          "option_2": "I’m going to take the train.",
+          "option_3": "I’ve already taken the train.",
+          "option_4": "I had been taking the train.",
+          "correct_answer": "2",
+          "note": "Be going to with the base verb can express a plan already decided.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/future-going-to-i-am-going-to-work"
+        },
+        {
+          "id": "eg-96",
+          "category": "Hardest · Spelling",
+          "question": "What spelling belongs in “the office ___ arranged the meeting”?",
+          "option_1": "secratary",
+          "option_2": "secretery",
+          "option_3": "secertary",
+          "option_4": "secretary",
+          "correct_answer": "4",
+          "note": "Secretary is spelled s-e-c-r-e-t-a-r-y.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/secretary"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "questions": [
+        {
+          "id": "eg-97",
+          "category": "Easy · Spelling",
+          "question": "Choose the correctly spelled word for how hot or cold something is.",
+          "option_1": "temprature",
+          "option_2": "temperatur",
+          "option_3": "temperature",
+          "option_4": "tempature",
+          "correct_answer": "3",
+          "note": "Temperature contains -per- before -ature.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/temperature"
+        },
+        {
+          "id": "eg-98",
+          "category": "Easy · Quantifiers",
+          "question": "Choose the completion that says one or the other of two equally available gates: “You may enter by ___ gate.”",
+          "option_1": "either",
+          "option_2": "neither",
+          "option_3": "another",
+          "option_4": "several",
+          "correct_answer": "1",
+          "note": "Either works with a singular noun and means one or the other of two.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/either"
+        },
+        {
+          "id": "eg-99",
+          "category": "Medium · Spelling",
+          "question": "Which standard spelling means “from one side to the other”?",
+          "option_1": "throug",
+          "option_2": "throuhg",
+          "option_3": "throgh",
+          "option_4": "through",
+          "correct_answer": "4",
+          "note": "Through ends in -ough. The silent gh is still written.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/through"
+        },
+        {
+          "id": "eg-100",
+          "category": "Medium · Present continuous",
+          "question": "Complete using the tense for a temporary activity in progress: “This month, I ___ with my aunt.”",
+          "option_1": "had stayed",
+          "option_2": "am staying",
+          "option_3": "stay every summer",
+          "option_4": "will have stayed",
+          "correct_answer": "2",
+          "note": "Am staying presents the accommodation as a temporary situation in progress.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+        },
+        {
+          "id": "eg-101",
+          "category": "Hard · Past continuous",
+          "question": "“Rain was falling when the match began.” Which part describes an action already in progress?",
+          "option_1": "was falling",
+          "option_2": "the match",
+          "option_3": "began",
+          "option_4": "when",
+          "correct_answer": "1",
+          "note": "Was falling is the past continuous; it sets the background to the start of the match.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/past-continuous-i-was-working"
+        },
+        {
+          "id": "eg-102",
+          "category": "Hardest · Spelling",
+          "question": "Which spelling means “a good chance to do something”?",
+          "option_1": "oppertunity",
+          "option_2": "oportunity",
+          "option_3": "opportunity",
+          "option_4": "opportunety",
+          "correct_answer": "3",
+          "note": "Opportunity starts with oppor- and ends in -tunity.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/opportunity"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "questions": [
+        {
+          "id": "eg-103",
+          "category": "Easy · Spelling",
+          "question": "Which spelling means “first, or not copied from something else”?",
+          "option_1": "origional",
+          "option_2": "original",
+          "option_3": "orginal",
+          "option_4": "origenal",
+          "correct_answer": "2",
+          "note": "Original has the sequence -igi- after the r.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/original"
+        },
+        {
+          "id": "eg-104",
+          "category": "Easy · Quantifiers",
+          "question": "Which sentence says there are more chairs than needed?",
+          "option_1": "There are too few chairs.",
+          "option_2": "There are enough chairs.",
+          "option_3": "There are not enough chairs.",
+          "option_4": "There are too many chairs.",
+          "correct_answer": "4",
+          "note": "Too many means more than the situation requires; it goes with plural count nouns such as chairs.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/too"
+        },
+        {
+          "id": "eg-105",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “the ability to learn and understand”?",
+          "option_1": "intelligence",
+          "option_2": "inteligence",
+          "option_3": "intelligance",
+          "option_4": "intellgence",
+          "correct_answer": "1",
+          "note": "Intelligence has two l’s and the ending -ence.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/intelligence"
+        },
+        {
+          "id": "eg-106",
+          "category": "Medium · Future prediction",
+          "question": "“Look at those dark clouds!” Which reply uses going to for a prediction based on present evidence?",
+          "option_1": "It rained last night.",
+          "option_2": "It has been raining.",
+          "option_3": "It’s going to rain.",
+          "option_4": "It was going to rain.",
+          "correct_answer": "3",
+          "note": "Going to can express a prediction based on evidence you see now.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/future-going-to-i-am-going-to-work"
+        },
+        {
+          "id": "eg-107",
+          "category": "Hard · Determiners",
+          "question": "Complete the response meaning neither of two choices: “I don't want ___ of those two jackets.”",
+          "option_1": "neither",
+          "option_2": "either",
+          "option_3": "both",
+          "option_4": "each",
+          "correct_answer": "2",
+          "note": "Not … either means that neither choice is wanted. Not both by itself does not rule out one jacket.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/either"
+        },
+        {
+          "id": "eg-108",
+          "category": "Hardest · Spelling",
+          "question": "Which spelling can start a concession such as “___ it was late, we stayed”?",
+          "option_1": "allthough",
+          "option_2": "althoug",
+          "option_3": "althouhg",
+          "option_4": "although",
+          "correct_answer": "4",
+          "note": "Although starts with al-, not all-, and ends in -though.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/although"
+        }
+      ]
     }
   ]
 }
