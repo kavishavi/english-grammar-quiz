@@ -1459,6 +1459,160 @@
           "source": "https://dictionary.cambridge.org/dictionary/english/although"
         }
       ]
+    },
+    {
+      "date": "2027-01-05",
+      "questions": [
+        {
+          "id": "eg-109",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names the day between Tuesday and Thursday?",
+          "option_1": "Wensday",
+          "option_2": "Wednesday",
+          "option_3": "Wednsday",
+          "option_4": "Wendesday",
+          "correct_answer": "2",
+          "note": "Wednesday retains the written d before the n, even though that d is usually silent.",
+          "source": "https://dictionary.cambridge.org/us/dictionary/english/wednesday"
+        },
+        {
+          "id": "eg-110",
+          "category": "Easy · Grammar",
+          "question": "Choose the standard comparison for a count: “The new edition has ___ illustrations than the old one.”",
+          "option_1": "far less",
+          "option_2": "little",
+          "option_3": "few",
+          "option_4": "fewer",
+          "correct_answer": "4",
+          "note": "Use fewer before a plural count noun such as illustrations when comparing numbers.",
+          "source": "https://dictionary.cambridge.org/uk/grammar/british-grammar/countability-less-or-fewer"
+        },
+        {
+          "id": "eg-111",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “uncomfortable or embarrassing”?",
+          "option_1": "awkward",
+          "option_2": "awkwerd",
+          "option_3": "awckward",
+          "option_4": "awkwaard",
+          "correct_answer": "1",
+          "note": "Awkward starts with awk- and ends in -ward.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/awkward"
+        },
+        {
+          "id": "eg-112",
+          "category": "Medium · Grammar",
+          "question": "Choose the form for a past state that is no longer true: “I ___ live next to a bakery, but now I live across town.”",
+          "option_1": "accustomed to",
+          "option_2": "use",
+          "option_3": "used to",
+          "option_4": "was used to",
+          "correct_answer": "3",
+          "note": "Used to plus the base form live describes a past state that no longer holds.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/word-choice-used-to-and-be-used-to"
+        },
+        {
+          "id": "eg-113",
+          "category": "Hard · Spelling",
+          "question": "What is the correct spelling of the noun for a written promise to repair or replace a product?",
+          "option_1": "garantee",
+          "option_2": "guarantee",
+          "option_3": "guarentee",
+          "option_4": "guarante",
+          "correct_answer": "2",
+          "note": "Guarantee begins with gua-, then has -ran-, and ends in -tee.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/guarantee"
+        },
+        {
+          "id": "eg-114",
+          "category": "Hardest · Grammar",
+          "question": "Choose the version with standard formal word order after initial “Never before.”",
+          "option_1": "Never before we have seen such a bright comet.",
+          "option_2": "Never before have seen we such a bright comet.",
+          "option_3": "Never before we saw such a comet.",
+          "option_4": "Never before have we seen such a bright comet.",
+          "correct_answer": "4",
+          "note": "With a negative adverbial at the front, the auxiliary have comes before the subject we.",
+          "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "questions": [
+        {
+          "id": "eg-115",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names a vehicle with two wheels that you ride by pedalling?",
+          "option_1": "bycycle",
+          "option_2": "bicyle",
+          "option_3": "bicycle",
+          "option_4": "bicycal",
+          "correct_answer": "3",
+          "note": "Bicycle starts with bi- and ends with cycle.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/bicycle"
+        },
+        {
+          "id": "eg-116",
+          "category": "Easy · Grammar",
+          "question": "Which word makes showing your pass a condition of entry? “You can't enter ___ you show your pass.”",
+          "option_1": "unless",
+          "option_2": "although",
+          "option_3": "whether",
+          "option_4": "because",
+          "correct_answer": "1",
+          "note": "Unless introduces the exception: you cannot enter if you do not show the pass.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/unless"
+        },
+        {
+          "id": "eg-117",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means a planned route or schedule for a trip?",
+          "option_1": "itenerary",
+          "option_2": "itenirary",
+          "option_3": "itinerery",
+          "option_4": "itinerary",
+          "correct_answer": "4",
+          "note": "Itinerary contains -iner- followed by -ary.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/itinerary"
+        },
+        {
+          "id": "eg-118",
+          "category": "Medium · Grammar",
+          "question": "The lights were off and the car was gone. Which completion expresses a strong deduction about the past? “They ___.”",
+          "option_1": "must leave now",
+          "option_2": "must've left",
+          "option_3": "must be about to leave",
+          "option_4": "must have leave",
+          "correct_answer": "2",
+          "note": "Must've is short for must have. With the past participle left, it marks a strong deduction about an earlier action.",
+          "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past"
+        },
+        {
+          "id": "eg-119",
+          "category": "Hard · Spelling",
+          "question": "Which adjective means “so important that you cannot do without it”?",
+          "option_1": "indispensable",
+          "option_2": "indispensible",
+          "option_3": "indispenzable",
+          "option_4": "indespensable",
+          "correct_answer": "1",
+          "note": "Indispensable is spelled with -sable, not -sible.",
+          "source": "https://dictionary.cambridge.org/us/dictionary/english/indispensable"
+        },
+        {
+          "id": "eg-120",
+          "category": "Hardest · Grammar",
+          "question": "Choose the future perfect to show the cataloguing will be complete before the museum reopens: “By the time the museum opens again, the team ___ every painting.”",
+          "option_1": "will be cataloguing",
+          "option_2": "has been cataloguing",
+          "option_3": "will have already catalogued",
+          "option_4": "had catalogued",
+          "correct_answer": "3",
+          "note": "Will have plus the past participle marks an action complete before a specified future point.",
+          "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect"
+        }
+      ]
     }
   ]
 }
