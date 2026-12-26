@@ -1613,6 +1613,160 @@
           "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect"
         }
       ]
+    },
+    {
+      "date": "2027-01-07",
+      "questions": [
+        {
+          "id": "eg-121",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names your brother’s or sister’s daughter?",
+          "option_1": "neiece",
+          "option_2": "niece",
+          "option_3": "neecee",
+          "option_4": "niecce",
+          "correct_answer": "2",
+          "note": "Niece is spelled with i before e.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/niece"
+        },
+        {
+          "id": "eg-122",
+          "category": "Easy · Grammar",
+          "question": "Which word fits? “There ___ two new buildings next to the school.”",
+          "option_1": "is",
+          "option_2": "was",
+          "option_3": "being",
+          "option_4": "are",
+          "correct_answer": "4",
+          "note": "Use there are before a plural noun such as two new buildings.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-s-and-there-are"
+        },
+        {
+          "id": "eg-123",
+          "category": "Medium · Spelling",
+          "question": "Which spelling names the group of people who officially control a country?",
+          "option_1": "government",
+          "option_2": "goverment",
+          "option_3": "govermant",
+          "option_4": "govenment",
+          "correct_answer": "1",
+          "note": "Government keeps the n of govern before -ment.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/government"
+        },
+        {
+          "id": "eg-124",
+          "category": "Medium · Grammar",
+          "question": "Which preposition fits? “Meera is very good ___ chess.”",
+          "option_1": "in",
+          "option_2": "on",
+          "option_3": "at",
+          "option_4": "for",
+          "correct_answer": "3",
+          "note": "We say good at an activity or a subject.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/good"
+        },
+        {
+          "id": "eg-125",
+          "category": "Hard · Spelling",
+          "question": "Which spelling means “not influenced or controlled by others”?",
+          "option_1": "independant",
+          "option_2": "independent",
+          "option_3": "indipendant",
+          "option_4": "indpendent",
+          "correct_answer": "2",
+          "note": "Independent ends in -ent, with e in the last syllable.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/independent"
+        },
+        {
+          "id": "eg-126",
+          "category": "Hardest · Grammar",
+          "question": "Choose the standard completion: “Not only ___ late, but they talked throughout the film.”",
+          "option_1": "they did arrive",
+          "option_2": "they arrived",
+          "option_3": "they arrive",
+          "option_4": "did they arrive",
+          "correct_answer": "4",
+          "note": "When not only opens the sentence, put the auxiliary before the subject: did they arrive.",
+          "source": "https://learnenglish.britishcouncil.org/grammar/c1-grammar/inversion-after-negative-adverbials"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "questions": [
+        {
+          "id": "eg-127",
+          "category": "Easy · Spelling",
+          "question": "Which spelling means “belonging to a country that is not your own”?",
+          "option_1": "foriegn",
+          "option_2": "forein",
+          "option_3": "foreign",
+          "option_4": "foreing",
+          "correct_answer": "3",
+          "note": "Foreign is spelled with ei and a silent g.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/foreign"
+        },
+        {
+          "id": "eg-128",
+          "category": "Easy · Grammar",
+          "question": "Which is the standard plural of “child”?",
+          "option_1": "children",
+          "option_2": "childs",
+          "option_3": "childrens",
+          "option_4": "childes",
+          "correct_answer": "1",
+          "note": "Child has an irregular plural: children.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/child"
+        },
+        {
+          "id": "eg-129",
+          "category": "Medium · Spelling",
+          "question": "Which spelling completes “I am ___ grateful for your help”?",
+          "option_1": "sincerly",
+          "option_2": "sinseerely",
+          "option_3": "sincerley",
+          "option_4": "sincerely",
+          "correct_answer": "4",
+          "note": "Sincerely keeps the whole word sincere and adds -ly.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/sincerely"
+        },
+        {
+          "id": "eg-130",
+          "category": "Medium · Grammar",
+          "question": "Which form fits? “Maya suggested ___ the museum on Sunday.”",
+          "option_1": "to visit",
+          "option_2": "visiting",
+          "option_3": "visit",
+          "option_4": "had visited",
+          "correct_answer": "2",
+          "note": "Suggest can be followed by an -ing form, but not by a to-infinitive.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/suggest"
+        },
+        {
+          "id": "eg-131",
+          "category": "Hard · Spelling",
+          "question": "Which spelling means “a person you have met but do not know well”?",
+          "option_1": "acquaintance",
+          "option_2": "aquaintance",
+          "option_3": "aquaintence",
+          "option_4": "acquintance",
+          "correct_answer": "1",
+          "note": "Acquaintance has a c before the q and ends in -ance.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/acquaintance"
+        },
+        {
+          "id": "eg-132",
+          "category": "Hardest · Grammar",
+          "question": "Which sentence uses the mandative subjunctive?",
+          "option_1": "It is essential that he will be present.",
+          "option_2": "It is essential that he was present.",
+          "option_3": "It is essential that he be present.",
+          "option_4": "It is essential for him to be present.",
+          "correct_answer": "3",
+          "note": "The mandative subjunctive uses the plain verb form, be, after expressions such as it is essential that.",
+          "source": "https://en.wikipedia.org/wiki/English_subjunctive"
+        }
+      ]
     }
   ]
 }
