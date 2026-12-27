@@ -1767,6 +1767,160 @@
           "source": "https://en.wikipedia.org/wiki/English_subjunctive"
         }
       ]
+    },
+    {
+      "date": "2027-01-09",
+      "questions": [
+        {
+          "id": "eg-133",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names a plant food such as a carrot or a potato?",
+          "option_1": "vegtable",
+          "option_2": "vegetable",
+          "option_3": "vegetabel",
+          "option_4": "vegitable",
+          "correct_answer": "2",
+          "note": "Vegetable keeps the e in the middle, even though it is often not heard.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/vegetable"
+        },
+        {
+          "id": "eg-134",
+          "category": "Easy · Grammar",
+          "question": "Which form completes “Yesterday we ___ to the market”?",
+          "option_1": "go",
+          "option_2": "gone",
+          "option_3": "going",
+          "option_4": "went",
+          "correct_answer": "4",
+          "note": "Went is the past simple of go.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/went"
+        },
+        {
+          "id": "eg-135",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “very strange”?",
+          "option_1": "weird",
+          "option_2": "wierd",
+          "option_3": "weerd",
+          "option_4": "weard",
+          "correct_answer": "1",
+          "note": "Weird is an exception to the usual i before e pattern.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/weird"
+        },
+        {
+          "id": "eg-136",
+          "category": "Medium · Grammar",
+          "question": "Which preposition completes “The meeting is ___ Monday”?",
+          "option_1": "in",
+          "option_2": "at",
+          "option_3": "on",
+          "option_4": "by",
+          "correct_answer": "3",
+          "note": "We use on with days of the week.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-time"
+        },
+        {
+          "id": "eg-137",
+          "category": "Hard · Spelling",
+          "question": "Which spelling names a piece of land with water all around it?",
+          "option_1": "iland",
+          "option_2": "island",
+          "option_3": "ilsand",
+          "option_4": "islend",
+          "correct_answer": "2",
+          "note": "Island has a silent s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/island"
+        },
+        {
+          "id": "eg-138",
+          "category": "Hardest · Grammar",
+          "question": "Which word completes “Of all five singers, Anu is the ___”?",
+          "option_1": "better",
+          "option_2": "good",
+          "option_3": "most good",
+          "option_4": "best",
+          "correct_answer": "4",
+          "note": "Best is the superlative of good, used when comparing three or more.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "questions": [
+        {
+          "id": "eg-139",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names a plan of times for events?",
+          "option_1": "shedule",
+          "option_2": "schedual",
+          "option_3": "schedule",
+          "option_4": "scedule",
+          "correct_answer": "3",
+          "note": "Schedule begins with sch and ends in -ule.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/schedule"
+        },
+        {
+          "id": "eg-140",
+          "category": "Easy · Grammar",
+          "question": "Choose the standard form: “If I ___ a bird, I would fly home.”",
+          "option_1": "were",
+          "option_2": "am",
+          "option_3": "will be",
+          "option_4": "have been",
+          "correct_answer": "1",
+          "note": "In an imagined situation, were is the standard formal choice after if I.",
+          "source": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/conditionals-zero-first-second"
+        },
+        {
+          "id": "eg-141",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “a period of one thousand years”?",
+          "option_1": "millenium",
+          "option_2": "milennium",
+          "option_3": "millennum",
+          "option_4": "millennium",
+          "correct_answer": "4",
+          "note": "Millennium has two l's and two n's.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/millennium"
+        },
+        {
+          "id": "eg-142",
+          "category": "Medium · Grammar",
+          "question": "Which word completes “Tom isn't here. He has ___ to Paris”?",
+          "option_1": "been",
+          "option_2": "gone",
+          "option_3": "went",
+          "option_4": "go",
+          "correct_answer": "2",
+          "note": "Has gone means he went and has not come back yet.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/gone"
+        },
+        {
+          "id": "eg-143",
+          "category": "Hard · Spelling",
+          "question": "Which spelling names the sweet food made from cacao?",
+          "option_1": "chocolate",
+          "option_2": "choclate",
+          "option_3": "chocolat",
+          "option_4": "chocholate",
+          "correct_answer": "1",
+          "note": "Chocolate keeps the second o, which is often not heard.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/chocolate"
+        },
+        {
+          "id": "eg-144",
+          "category": "Hardest · Grammar",
+          "question": "Choose the standard completion: “I'd rather you ___ here tonight.”",
+          "option_1": "will stay",
+          "option_2": "to stay",
+          "option_3": "stayed",
+          "option_4": "staying",
+          "correct_answer": "3",
+          "note": "After would rather with a different subject, use the past simple, even about the future.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/would-rather"
+        }
+      ]
     }
   ]
 }
