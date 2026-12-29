@@ -1921,6 +1921,160 @@
           "source": "https://dictionary.cambridge.org/grammar/british-grammar/would-rather"
         }
       ]
+    },
+    {
+      "date": "2027-01-11",
+      "questions": [
+        {
+          "id": "eg-145",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names the tool with two blades used to cut paper?",
+          "option_1": "sissors",
+          "option_2": "scissors",
+          "option_3": "scisors",
+          "option_4": "scissers",
+          "correct_answer": "2",
+          "note": "Scissors has a silent c and a double s in the middle.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/scissors"
+        },
+        {
+          "id": "eg-146",
+          "category": "Easy · Grammar",
+          "question": "Which word completes “My sister is taller ___ me”?",
+          "option_1": "then",
+          "option_2": "that",
+          "option_3": "as",
+          "option_4": "than",
+          "correct_answer": "4",
+          "note": "We use than after a comparative such as taller.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/than"
+        },
+        {
+          "id": "eg-147",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “truthful and not likely to cheat”?",
+          "option_1": "honest",
+          "option_2": "honesst",
+          "option_3": "honnest",
+          "option_4": "honiste",
+          "correct_answer": "1",
+          "note": "Honest starts with a silent h.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/honest"
+        },
+        {
+          "id": "eg-148",
+          "category": "Medium · Grammar",
+          "question": "Which word completes “There isn't ___ milk left”?",
+          "option_1": "some",
+          "option_2": "a few",
+          "option_3": "any",
+          "option_4": "no",
+          "correct_answer": "3",
+          "note": "Any is the usual choice with a negative verb and an uncountable noun.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/some-and-any"
+        },
+        {
+          "id": "eg-149",
+          "category": "Hard · Spelling",
+          "question": "Which British spelling names rings and necklaces as a group?",
+          "option_1": "jewellry",
+          "option_2": "jewellery",
+          "option_3": "jewlery",
+          "option_4": "jewelerry",
+          "correct_answer": "2",
+          "note": "British English spells it jewellery; American English uses jewelry.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/jewellery"
+        },
+        {
+          "id": "eg-150",
+          "category": "Hardest · Grammar",
+          "question": "Choose the standard completion: “The police ___ looking into the matter.”",
+          "option_1": "is",
+          "option_2": "has been",
+          "option_3": "was being",
+          "option_4": "are",
+          "correct_answer": "4",
+          "note": "Police takes a plural verb.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/police"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "questions": [
+        {
+          "id": "eg-151",
+          "category": "Easy · Spelling",
+          "question": "Which spelling means “awake and aware of what is around you”?",
+          "option_1": "concious",
+          "option_2": "consious",
+          "option_3": "conscious",
+          "option_4": "conscieus",
+          "correct_answer": "3",
+          "note": "Conscious contains sc before -ious.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/conscious"
+        },
+        {
+          "id": "eg-152",
+          "category": "Easy · Grammar",
+          "question": "Which word completes “She speaks French very ___”?",
+          "option_1": "well",
+          "option_2": "good",
+          "option_3": "fine way",
+          "option_4": "nicety",
+          "correct_answer": "1",
+          "note": "Well is the adverb that describes how someone speaks.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/good-or-well"
+        },
+        {
+          "id": "eg-153",
+          "category": "Medium · Spelling",
+          "question": "Which spelling names a ruler of ancient Egypt?",
+          "option_1": "pharoahh",
+          "option_2": "phairaoh",
+          "option_3": "pharraoh",
+          "option_4": "pharaoh",
+          "correct_answer": "4",
+          "note": "Pharaoh ends in -aoh.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/pharaoh"
+        },
+        {
+          "id": "eg-154",
+          "category": "Medium · Grammar",
+          "question": "Which phrase completes “I am looking forward to ___ you”?",
+          "option_1": "see",
+          "option_2": "seeing",
+          "option_3": "be seen",
+          "option_4": "seen",
+          "correct_answer": "2",
+          "note": "In look forward to, to is a preposition, so the -ing form follows it.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/look-forward-to"
+        },
+        {
+          "id": "eg-155",
+          "category": "Hard · Spelling",
+          "question": "Which spelling means “a system of official rules and offices”?",
+          "option_1": "bureaucracy",
+          "option_2": "beaurocracy",
+          "option_3": "bureacracy",
+          "option_4": "burocracy",
+          "correct_answer": "1",
+          "note": "Bureaucracy is built on bureau, followed by -cracy.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/bureaucracy"
+        },
+        {
+          "id": "eg-156",
+          "category": "Hardest · Grammar",
+          "question": "Choose the standard form: “By next June, she ___ here for ten years.”",
+          "option_1": "works",
+          "option_2": "has worked",
+          "option_3": "will have worked",
+          "option_4": "will work",
+          "correct_answer": "3",
+          "note": "The future perfect shows a length of time completed by a point in the future.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/future-perfect-simple-i-will-have-worked-eight-hours"
+        }
+      ]
     }
   ]
 }
