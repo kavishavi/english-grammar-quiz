@@ -2075,6 +2075,160 @@
           "source": "https://dictionary.cambridge.org/grammar/british-grammar/future-perfect-simple-i-will-have-worked-eight-hours"
         }
       ]
+    },
+    {
+      "date": "2027-01-13",
+      "questions": [
+        {
+          "id": "eg-157",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names the part of the mouth used for tasting and speaking?",
+          "option_1": "toungue",
+          "option_2": "tongue",
+          "option_3": "tonngue",
+          "option_4": "tounngue",
+          "correct_answer": "2",
+          "note": "Tongue ends in -gue.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/tongue"
+        },
+        {
+          "id": "eg-158",
+          "category": "Easy · Grammar",
+          "question": "Which word completes “Have you finished your homework ___?”",
+          "option_1": "since",
+          "option_2": "ago",
+          "option_3": "already not",
+          "option_4": "yet",
+          "correct_answer": "4",
+          "note": "Yet is common in questions about something expected.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/yet"
+        },
+        {
+          "id": "eg-159",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “to protect or watch over”?",
+          "option_1": "guard",
+          "option_2": "gaurde",
+          "option_3": "guarrd",
+          "option_4": "guared",
+          "correct_answer": "1",
+          "note": "Guard has a silent u after g.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/guard"
+        },
+        {
+          "id": "eg-160",
+          "category": "Medium · Grammar",
+          "question": "Which phrase completes “There are ___ apples left, enough for two pies”?",
+          "option_1": "a little",
+          "option_2": "much",
+          "option_3": "a few",
+          "option_4": "an",
+          "correct_answer": "3",
+          "note": "A few is used with plural countable nouns and means some.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/little-a-little-few-a-few"
+        },
+        {
+          "id": "eg-161",
+          "category": "Hard · Spelling",
+          "question": "Which spelling names words that end with the same sound?",
+          "option_1": "ryhme",
+          "option_2": "rhyme",
+          "option_3": "rhime",
+          "option_4": "ryme",
+          "correct_answer": "2",
+          "note": "Rhyme has a silent h after r.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/rhyme"
+        },
+        {
+          "id": "eg-162",
+          "category": "Hardest · Grammar",
+          "question": "Which word completes “The shop is ___ the bank and the post office”?",
+          "option_1": "among",
+          "option_2": "middle",
+          "option_3": "across",
+          "option_4": "between",
+          "correct_answer": "4",
+          "note": "Between places something with a separate thing on each side.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/between"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "questions": [
+        {
+          "id": "eg-163",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names a loan used to buy a house?",
+          "option_1": "morgage",
+          "option_2": "mortage",
+          "option_3": "mortgage",
+          "option_4": "morguage",
+          "correct_answer": "3",
+          "note": "Mortgage has a silent t.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/mortgage"
+        },
+        {
+          "id": "eg-164",
+          "category": "Easy · Grammar",
+          "question": "Which word shows that a rule requires it? “You ___ wear a seat belt.”",
+          "option_1": "must",
+          "option_2": "might",
+          "option_3": "may",
+          "option_4": "could",
+          "correct_answer": "1",
+          "note": "Must expresses obligation.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/must"
+        },
+        {
+          "id": "eg-165",
+          "category": "Medium · Spelling",
+          "question": "Which spelling means “physical activity to stay healthy”?",
+          "option_1": "excercise",
+          "option_2": "exersise",
+          "option_3": "exercize",
+          "option_4": "exercise",
+          "correct_answer": "4",
+          "note": "Exercise has x and then e, with no c after the x.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/exercise"
+        },
+        {
+          "id": "eg-166",
+          "category": "Medium · Grammar",
+          "question": "Choose the standard completion: “If it rains, we ___ at home.”",
+          "option_1": "would stay",
+          "option_2": "will stay",
+          "option_3": "stayed",
+          "option_4": "had stayed",
+          "correct_answer": "2",
+          "note": "A first conditional uses the present in the if-clause and will in the result.",
+          "source": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/conditionals-zero-first-second"
+        },
+        {
+          "id": "eg-167",
+          "category": "Hard · Spelling",
+          "question": "Which spelling names a serious infection of the lungs?",
+          "option_1": "pneumonia",
+          "option_2": "neumonia",
+          "option_3": "pnuemonia",
+          "option_4": "pneumonea",
+          "correct_answer": "1",
+          "note": "Pneumonia begins with a silent p.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/pneumonia"
+        },
+        {
+          "id": "eg-168",
+          "category": "Hardest · Grammar",
+          "question": "Choose the standard completion: “Would you mind ___ the window?”",
+          "option_1": "to open",
+          "option_2": "open",
+          "option_3": "opening",
+          "option_4": "opened",
+          "correct_answer": "3",
+          "note": "Would you mind is followed by an -ing form.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/mind"
+        }
+      ]
     }
   ]
 }
