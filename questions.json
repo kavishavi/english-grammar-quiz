@@ -2229,6 +2229,160 @@
           "source": "https://dictionary.cambridge.org/grammar/british-grammar/mind"
         }
       ]
+    },
+    {
+      "date": "2027-01-15",
+      "questions": [
+        {
+          "id": "eg-169",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names the first meal of the day?",
+          "option_1": "brekfast",
+          "option_2": "breakfast",
+          "option_3": "brekfist",
+          "option_4": "brakfast",
+          "correct_answer": "2",
+          "note": "Breakfast is spelled with “break” and “fast”.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/breakfast"
+        },
+        {
+          "id": "eg-170",
+          "category": "Easy · Grammar",
+          "question": "Which word is the usual plural of “mouse”, the small animal?",
+          "option_1": "mouses",
+          "option_2": "mices",
+          "option_3": "mouse’s",
+          "option_4": "mice",
+          "correct_answer": "4",
+          "note": "The plural of the animal is mice.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/mice"
+        },
+        {
+          "id": "eg-171",
+          "category": "Medium · Spelling",
+          "question": "Which spelling names a building where old and important objects are shown?",
+          "option_1": "museum",
+          "option_2": "musuem",
+          "option_3": "musiem",
+          "option_4": "meuseum",
+          "correct_answer": "1",
+          "note": "Museum has “u-s-e-u-m” after the m.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/museum"
+        },
+        {
+          "id": "eg-172",
+          "category": "Medium · Grammar",
+          "question": "Which preposition completes “She is very interested ___ music”?",
+          "option_1": "on",
+          "option_2": "at",
+          "option_3": "in",
+          "option_4": "of",
+          "correct_answer": "3",
+          "note": "We say “interested in” something.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/interested"
+        },
+        {
+          "id": "eg-173",
+          "category": "Hard · Spelling",
+          "question": "Which spelling names a dark shape seen against a lighter background?",
+          "option_1": "silouette",
+          "option_2": "silhouette",
+          "option_3": "silhoette",
+          "option_4": "sillhouette",
+          "correct_answer": "2",
+          "note": "Silhouette has a silent h after sil.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/silhouette"
+        },
+        {
+          "id": "eg-174",
+          "category": "Hardest · Grammar",
+          "question": "Which word completes “I can’t swim. I wish I ___ how”?",
+          "option_1": "know",
+          "option_2": "will know",
+          "option_3": "am knowing",
+          "option_4": "knew",
+          "correct_answer": "4",
+          "note": "Wish plus a past form expresses a present wish.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/wish"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "questions": [
+        {
+          "id": "eg-175",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names the day after Monday?",
+          "option_1": "Teusday",
+          "option_2": "Tuseday",
+          "option_3": "Tuesday",
+          "option_4": "Tuesdey",
+          "correct_answer": "3",
+          "note": "The correct spelling is Tuesday.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/tuesday"
+        },
+        {
+          "id": "eg-176",
+          "category": "Easy · Grammar",
+          "question": "Which word is the comparative form of “good”?",
+          "option_1": "better",
+          "option_2": "gooder",
+          "option_3": "more good",
+          "option_4": "best",
+          "correct_answer": "1",
+          "note": "Good has an irregular comparative, better.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/better"
+        },
+        {
+          "id": "eg-177",
+          "category": "Medium · Spelling",
+          "question": "Which spelling completes “The ___ is sunny today”?",
+          "option_1": "wheather",
+          "option_2": "weathar",
+          "option_3": "weatherr",
+          "option_4": "weather",
+          "correct_answer": "4",
+          "note": "Weather means conditions such as sun and rain.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/weather"
+        },
+        {
+          "id": "eg-178",
+          "category": "Medium · Grammar",
+          "question": "Which word completes the question tag “Let’s go for a walk, ___ we?”",
+          "option_1": "will",
+          "option_2": "shall",
+          "option_3": "do",
+          "option_4": "are",
+          "correct_answer": "2",
+          "note": "The usual tag after “Let’s” is “shall we?”.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/tags"
+        },
+        {
+          "id": "eg-179",
+          "category": "Hard · Spelling",
+          "question": "Which spelling names a green vegetable with a thick stem and tight flower heads?",
+          "option_1": "broccoli",
+          "option_2": "brocolli",
+          "option_3": "brocoli",
+          "option_4": "broccolli",
+          "correct_answer": "1",
+          "note": "Broccoli has two c’s and one l.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/broccoli"
+        },
+        {
+          "id": "eg-180",
+          "category": "Hardest · Grammar",
+          "question": "Which form completes “You had better ___ now, or you will miss the bus”?",
+          "option_1": "to leave",
+          "option_2": "leaving",
+          "option_3": "leave",
+          "option_4": "left",
+          "correct_answer": "3",
+          "note": "Had better is followed by the base form of a verb.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/had-better"
+        }
+      ]
     }
   ]
 }
