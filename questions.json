@@ -2383,6 +2383,160 @@
           "source": "https://dictionary.cambridge.org/grammar/british-grammar/had-better"
         }
       ]
+    },
+    {
+      "date": "2027-01-17",
+      "questions": [
+        {
+          "id": "eg-181",
+          "category": "Easy · Spelling",
+          "question": "Which spelling names the first month of the year?",
+          "option_1": "Janury",
+          "option_2": "January",
+          "option_3": "Januay",
+          "option_4": "Janary",
+          "correct_answer": "2",
+          "note": "The correct spelling is January.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/january"
+        },
+        {
+          "id": "eg-182",
+          "category": "Easy · Grammar",
+          "question": "Which word is the usual plural of “foot”, the body part?",
+          "option_1": "foots",
+          "option_2": "feets",
+          "option_3": "footes",
+          "option_4": "feet",
+          "correct_answer": "4",
+          "note": "The plural of foot is feet.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/feet"
+        },
+        {
+          "id": "eg-183",
+          "category": "Medium · Spelling",
+          "question": "Which spelling names the room where food is cooked?",
+          "option_1": "kitchen",
+          "option_2": "kitchin",
+          "option_3": "kichen",
+          "option_4": "kitchan",
+          "correct_answer": "1",
+          "note": "The correct spelling is kitchen.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/kitchen"
+        },
+        {
+          "id": "eg-184",
+          "category": "Medium · Grammar",
+          "question": "Which word is the superlative form of “bad”?",
+          "option_1": "worse",
+          "option_2": "baddest",
+          "option_3": "worst",
+          "option_4": "most bad",
+          "correct_answer": "3",
+          "note": "Bad, worse and worst are the three forms.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/worst"
+        },
+        {
+          "id": "eg-185",
+          "category": "Hard · Spelling",
+          "question": "Which spelling means how tall someone or something is?",
+          "option_1": "hieght",
+          "option_2": "height",
+          "option_3": "heigth",
+          "option_4": "heightt",
+          "correct_answer": "2",
+          "note": "The measurement from bottom to top is height.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/height"
+        },
+        {
+          "id": "eg-186",
+          "category": "Hardest · Grammar",
+          "question": "Which form completes “She suggested ___ a taxi”?",
+          "option_1": "to take",
+          "option_2": "take",
+          "option_3": "took",
+          "option_4": "taking",
+          "correct_answer": "4",
+          "note": "Suggest can be followed by an -ing form.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/suggest"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "questions": [
+        {
+          "id": "eg-187",
+          "category": "Easy · Spelling",
+          "question": "Which spelling completes “I stayed in ___ it was raining”?",
+          "option_1": "becuase",
+          "option_2": "becouse",
+          "option_3": "because",
+          "option_4": "becaus",
+          "correct_answer": "3",
+          "note": "Because introduces a reason.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/because"
+        },
+        {
+          "id": "eg-188",
+          "category": "Easy · Grammar",
+          "question": "Which word completes “This book is mine, and that one is ___”?",
+          "option_1": "yours",
+          "option_2": "your",
+          "option_3": "you’re",
+          "option_4": "you",
+          "correct_answer": "1",
+          "note": "Yours is the possessive pronoun and stands alone.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/yours"
+        },
+        {
+          "id": "eg-189",
+          "category": "Medium · Spelling",
+          "question": "Which spelling names a place where sick people are treated?",
+          "option_1": "hospitel",
+          "option_2": "hosptial",
+          "option_3": "hosptal",
+          "option_4": "hospital",
+          "correct_answer": "4",
+          "note": "The correct spelling is hospital.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/hospital"
+        },
+        {
+          "id": "eg-190",
+          "category": "Medium · Grammar",
+          "question": "Which word is the past tense of “teach”?",
+          "option_1": "teached",
+          "option_2": "taught",
+          "option_3": "thought",
+          "option_4": "taut",
+          "correct_answer": "2",
+          "note": "Teach has the irregular past form taught.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/taught"
+        },
+        {
+          "id": "eg-191",
+          "category": "Hard · Spelling",
+          "question": "Which spelling means “to go out of sight”?",
+          "option_1": "disappear",
+          "option_2": "disapear",
+          "option_3": "disaper",
+          "option_4": "disapeer",
+          "correct_answer": "1",
+          "note": "Disappear is dis + appear: one s and two p’s.",
+          "source": "https://dictionary.cambridge.org/dictionary/english/disappear"
+        },
+        {
+          "id": "eg-192",
+          "category": "Hardest · Grammar",
+          "question": "Which form completes “I’d rather ___ at home tonight”?",
+          "option_1": "to stay",
+          "option_2": "staying",
+          "option_3": "stay",
+          "option_4": "to staying",
+          "correct_answer": "3",
+          "note": "Would rather is followed by the base form of a verb.",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/would-rather-would-sooner"
+        }
+      ]
     }
   ]
 }
